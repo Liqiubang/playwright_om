@@ -1,0 +1,20 @@
+# 测试产物
+report/
+screenshot/
+
+# 登录态文件/用户目录，含 token/cookie，请勿提交
+auth.json
+.auth-profile/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# venv
+.venv/
+
+# pytest / playwright
+.pytest_cache/
+test-results/
+playwright-report/
